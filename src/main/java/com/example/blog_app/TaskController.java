@@ -8,8 +8,8 @@ import org.springframework.web.bind.annotation.RequestParam;
 @Controller
 public class TaskController {
     @GetMapping("/tasks")
-    public String () {
-        return /tasks;
+    public String tasks(){
+        return "tasks";
     }
     
 }
