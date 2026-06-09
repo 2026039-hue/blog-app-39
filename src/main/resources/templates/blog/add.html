@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ja" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新しい記事</title>
+</head>
+<body>
+    <h1>新しい記事</h1>
+    <form th:action="@{/saveBlogs}" th:object="${blog}" method="post">
+     <p><input type="text" th:field="*{name}" placeholder="著者名" ></p>
+     <p><input type="text" th:field="*{title}" placeholder="タイトル" ></p>
+     <p><textarea th:field="*{notes}" id="notes" rows="5" cols="25" placeholder="記事を追加"></textarea></p>
+     <input type="submit" value="投稿">
+    </form>
+    <a href="/blogs">キャンセル</a>
+
+
+</body>
+</html>
