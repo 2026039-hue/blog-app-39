@@ -4,8 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="/css/new.css">
 </head>
 <body>
+     <div class="mainheader">
+        <h1 class="header">Spring</h1>
+        <nav>
+            <a href="/blogs">ホーム</a>
+            <a href="/blog/add">＋ 記事を追加</a>
+        </nav>
+    </div>
    <p><span th:text="${blog.title}">こころ</span></p>
    <p><span th:text="${blog.name}">夏目漱石</span></p>
    <p><span th:text="${blog.notes}">夏目漱石</span></p>

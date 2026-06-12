@@ -4,8 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>新しい記事</title>
+    <link rel="stylesheet" href="/css/add.css">
 </head>
 <body>
+     <div class="mainheader">
+        <h1 class="header">Spring</h1>
+        <nav>
+            <a href="/blogs">ホーム</a>
+            <a href="/blog/add">＋ 記事を追加</a>
+        </nav>
+    </div>
     <h1>新しい記事</h1>
     <form th:action="@{/saveBlogs}" th:object="${blog}" method="post">
      <p><input type="text" th:field="*{name}" placeholder="著者名" ></p>
